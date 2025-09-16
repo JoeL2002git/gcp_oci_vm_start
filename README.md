@@ -19,13 +19,19 @@ Loom: <[GCP](https://www.loom.com/share/192128c6d3774e14a8fb78575aba9cad?sid=4d6
 5. Boot disk: default minimal
 6. Network: default VPC; ephemeral public IP
 
+![alt text](image-1.png)
+
 ### Start/Stop
 - Start: GCP 0 minutes 0 second
 - Stop: GCP 3 minutes 41 second
 
+![alt text](image-2.png)
+
 ### Delete
 - Delete instance and verify no disks/IPs remain
 - Delete: GCP 3 minutes 49 second
+
+![alt text](image.png)
 
 ---
 
