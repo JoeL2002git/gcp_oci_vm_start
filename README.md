@@ -77,4 +77,4 @@ Loom: <[GCP](https://www.loom.com/share/192128c6d3774e14a8fb78575aba9cad?sid=4d6
 
 
 ### Preference (OCI vs GCP) and Why
-Personally if I have to choose, I would choose Google virtual machine because its beginner friendly, one of the best network performance, and it tends to be cheaper than that of Azure. But if I am working with microsoft services such as Office 365 and SQL Server, I may lean toward Azure VM instead.
+Personally if I have to choose, I would choose Google virtual machine because its beginner friendly, has one of the best network performance, and it tends to be cheaper than that of Azure. Google cloud VM platform has a clean, easy to use interface that makes learning less overwhelming. They also integrate powerful tools like BigQuery that are often used in modern tech. For student like myself, Google provides free credit which gives me hands on experience without paying heavy upfront costs. It is important to not that if I am working with microsoft services such as Office 365 and SQL Server, I may lean toward Azure VM instead. 
