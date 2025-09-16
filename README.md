@@ -44,15 +44,19 @@ Loom: <[GCP](https://www.loom.com/share/192128c6d3774e14a8fb78575aba9cad?sid=4d6
 5. Administrator Account: Set own username/password
 6. Boot volume: default minimal
 
+![alt text](image-3.png)
 
 ### Start/Stop
 - Start: Azure 0 minutes 0 second
 - Stop: Azure 4 minutes 47 second
 
+![alt text](image-4.png)
 
 ### Terminate
 - Terminate and delete boot volume; verify cleanup
 - Delete: Azure 5 minutes 15 second
+
+![alt text](image-5.png)
 
 ---
 
